@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chirag Self-Healing Software Engineering Platform
 
 ## Overview
@@ -80,3 +81,7 @@ More features and functionalities will be added as development progresses.
 
 **Chirag Jain**
 
+=======
+# Chirag-Self-Healing-Software-Engineering-Platform-Project
+An AI-powered Self-Healing Software Engineering Platform designed to automatically detect, analyze, and resolve software issues. The platform aims to improve system reliability through intelligent monitoring, automated error detection, root cause analysis, and self-healing mechanisms.
+>>>>>>> 4262d32583393961c391a8c8480c623479bcd704
