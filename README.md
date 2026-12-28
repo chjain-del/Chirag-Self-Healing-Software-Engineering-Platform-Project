@@ -1,34 +1,48 @@
-<<<<<<< HEAD
+
 # Chirag Self-Healing Software Engineering Platform
 
 ## Overview
 
-An AI-powered Self-Healing Software Engineering Platform designed to automatically detect, analyze, and resolve software issues.
+An AI-powered Self-Healing Software Engineering Platform designed to detect, analyze, and resolve software issues.
 
-The platform aims to improve system reliability through intelligent monitoring, automated error detection, root cause analysis, and self-healing mechanisms.
+The platform aims to improve software reliability through automated failure detection, root cause analysis, and safe issue resolution.
+
+An AI-powered Self-Healing Software Engineering Platform designed to automatically detect, analyze, and resolve software issues. The platform aims to improve system reliability through intelligent monitoring, automated error detection, root cause analysis, and self-healing mechanisms.
 
 ## Objectives
 
 - Automated software issue detection.
 - Intelligent error analysis.
 - Root cause identification.
-- Automated issue resolution.
-- Improved system reliability and performance.
+- Safe and tested issue resolution.
+- Improved software reliability.
 
 ## Technology Stack
 
 - **Backend:** Python, FastAPI
 - **API Documentation:** Swagger UI
+- **Database:** PostgreSQL (SQLite alternative for initial stages)
 - **Version Control:** Git & GitHub
+- **Testing:** Pytest
 
 ## Project Structure
 
 ```text
-project/
-├── main.py
-├── README.md
+self-healing-platform/
+├── app/
+│   ├── main.py
+│   ├── core/
+│   ├── modules/
+│   ├── database/
+│   └── dependencies/
+├── core/
+├── demo_app/
+├── tests/
+├── docs/
 ├── requirements.txt
-└── venv/
+├── README.md
+├── .env.example
+└── .gitignore
 ```
 
 ## Installation and Setup
@@ -37,7 +51,7 @@ project/
 
 ```bash
 git clone <repository-url>
-cd Chirag-Self-Healing-Software-Engineering-Platform-Project
+cd self-healing-platform
 ```
 
 ### 2. Create Virtual Environment
@@ -55,33 +69,27 @@ source venv/bin/activate
 ### 4. Install Dependencies
 
 ```bash
-pip install "fastapi[standard]"
+pip install -r requirements.txt
 ```
 
 ### 5. Run the Application
 
 ```bash
-fastapi dev main.py
+uvicorn app.main:app --reload
 ```
 
 ## API Documentation
 
-Once the application is running, access:
+Once the application is running:
 
 - Swagger UI: http://127.0.0.1:8000/docs
 - API Root: http://127.0.0.1:8000/
 
 ## Project Status
 
-Currently in the initial development and setup phase.
-
-More features and functionalities will be added as development progresses.
+Currently in the initial development phase. Features will be implemented progressively according to the project stages.
 
 ## Author
 
-**Chirag Jain**
+Chirag Jain
 
-=======
-# Chirag-Self-Healing-Software-Engineering-Platform-Project
-An AI-powered Self-Healing Software Engineering Platform designed to automatically detect, analyze, and resolve software issues. The platform aims to improve system reliability through intelligent monitoring, automated error detection, root cause analysis, and self-healing mechanisms.
->>>>>>> 4262d32583393961c391a8c8480c623479bcd704
